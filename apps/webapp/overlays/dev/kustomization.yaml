@@ -5,7 +5,7 @@ resources:
   - ../../base
 images:
   - name: nginx
-    newTag: "1.99.99-inexistant"
+    newTag: "1.25"
 patches:
   - target:
       kind: Deployment
@@ -13,4 +13,4 @@ patches:
     patch: |-
       - op: replace
         path: /spec/replicas
-        value: 4
+        value: 2
