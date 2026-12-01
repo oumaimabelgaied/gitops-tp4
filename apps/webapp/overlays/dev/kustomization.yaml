@@ -13,4 +13,4 @@ patches:
     patch: |-
       - op: replace
         path: /spec/replicas
-        value: 4
+        value: 2
